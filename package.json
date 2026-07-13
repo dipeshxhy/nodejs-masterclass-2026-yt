@@ -1,0 +1,26 @@
+{
+  "name": "nodejs-masterclass-2026-yt",
+  "version": "1.0.0",
+  "description": "Complete Backend Development Course with NodeJS, expressjs, postgres, redis",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc"
+  },
+  "keywords": [
+    "nodejs",
+    "backend",
+    "sangam mukherjee",
+    "2026"
+  ],
+  "author": "Dipesh Chaudhary",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.2",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.23.1",
+    "typescript": "^7.0.2"
+  }
+}
